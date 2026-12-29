@@ -1,103 +1,153 @@
 const dishes = [
   {
-    name: 'Whipped feta & honey',
-    category: 'small-plates',
-    categoryLabel: 'Small plate',
-    description: 'Warm pita, local honey, lemon zest & a little chili crunch.',
-    price: 12,
-    emoji: '🧀',
+    name: 'Butter croissant',
+    category: 'cakes-pastries',
+    categoryLabel: 'Cakes & Pastries',
+    description: 'Flaky, golden layers folded with rich cultured butter.',
+    price: 120,
+    emoji: '🥐',
     background: '#eee8d8',
-    tag: 'A house favorite'
+    tag: 'Fresh from the oven'
   },
   {
-    name: 'Crispy garden greens',
-    category: 'small-plates',
-    categoryLabel: 'Small plate',
-    description: 'Little gem, green goddess dressing, toasted sourdough crumbs.',
-    price: 11,
-    emoji: '🥗',
-    background: '#e5eadc',
-    tag: 'Vegetarian'
-  },
-  {
-    name: 'Roasted tomato toast',
-    category: 'small-plates',
-    categoryLabel: 'Small plate',
-    description: 'Slow-roasted tomatoes, whipped ricotta, basil on country bread.',
-    price: 13,
-    emoji: '🍅',
+    name: 'Cinnamon roll',
+    category: 'cakes-pastries',
+    categoryLabel: 'Cakes & Pastries',
+    description: 'Soft, swirled dough with cinnamon sugar and vanilla glaze.',
+    price: 150,
+    emoji: '🥮',
     background: '#f0e2d9',
-    tag: 'Made for sharing'
+    tag: 'House favorite'
   },
   {
-    name: 'Sunday kind of pasta',
-    category: 'mains',
-    categoryLabel: 'Main',
-    description: 'Hand-cut pappardelle, slow Sunday sauce, parmesan, fresh basil.',
-    price: 24,
-    emoji: '🍝',
-    background: '#efe4d5',
-    tag: 'Most loved'
-  },
-  {
-    name: 'The really good burger',
-    category: 'mains',
-    categoryLabel: 'Main',
-    description: 'Grass-fed beef, sharp cheddar, house pickles, golden fries.',
-    price: 22,
-    emoji: '🍔',
-    background: '#eee3d2',
-    tag: 'A house favorite'
-  },
-  {
-    name: 'Crispy skin salmon',
-    category: 'mains',
-    categoryLabel: 'Main',
-    description: 'Herby potato smash, charred lemon, whatever greens look good.',
-    price: 27,
-    emoji: '🐟',
-    background: '#e5e9e5',
-    tag: 'Fresh catch'
-  },
-  {
-    name: 'Mushroom & farro bowl',
-    category: 'mains',
-    categoryLabel: 'Main',
-    description: 'Roasted mushrooms, nutty farro, greens, lemon tahini.',
-    price: 20,
-    emoji: '🍄',
-    background: '#ebe6dc',
-    tag: 'Plant based'
-  },
-  {
-    name: 'Olive oil cake',
-    category: 'something-sweet',
-    categoryLabel: 'Something sweet',
-    description: 'Citrus-soaked, soft in the middle, finished with cream.',
-    price: 10,
+    name: 'Chocolate truffle pastry',
+    category: 'cakes-pastries',
+    categoryLabel: 'Cakes & Pastries',
+    description: 'Dark chocolate sponge layered with silky ganache.',
+    price: 180,
     emoji: '🍰',
-    background: '#f0e5d8',
+    background: '#eee3d2',
     tag: 'Baked here'
   },
   {
-    name: 'Very good vanilla scoop',
-    category: 'something-sweet',
-    categoryLabel: 'Something sweet',
-    description: 'Real vanilla bean, a little sea salt, a lot of nostalgia.',
-    price: 7,
-    emoji: '🍨',
-    background: '#e9e8dc',
-    tag: 'Vegetarian'
+    name: 'Red velvet slice',
+    category: 'cakes-pastries',
+    categoryLabel: 'Cakes & Pastries',
+    description: 'Velvety cocoa cake with cream cheese frosting.',
+    price: 180,
+    emoji: '🍰',
+    background: '#f0e5d8',
+    tag: 'Customer favorite'
   },
   {
-    name: 'Chocolate for the table',
-    category: 'something-sweet',
-    categoryLabel: 'Something sweet',
-    description: 'Dark chocolate pot de crème, flaky salt, shortbread.',
-    price: 11,
+    name: 'Blueberry cheesecake',
+    category: 'cakes-pastries',
+    categoryLabel: 'Cakes & Pastries',
+    description: 'Creamy baked cheesecake topped with blueberry compote.',
+    price: 220,
+    emoji: '🍰',
+    background: '#e5e9e5',
+    tag: 'Made in-house'
+  },
+  {
+    name: 'Chocolate chip cookie',
+    category: 'cookies-desserts',
+    categoryLabel: 'Cookies & Desserts',
+    description: 'A crisp edge, a soft center, and plenty of chocolate.',
+    price: 120,
+    emoji: '🍪',
+    background: '#eee8d8',
+    tag: 'Baked today'
+  },
+  {
+    name: 'Fudgy brownie',
+    category: 'cookies-desserts',
+    categoryLabel: 'Cookies & Desserts',
+    description: 'Deep chocolate brownie with a crackly top and soft middle.',
+    price: 140,
     emoji: '🍫',
     background: '#e9dfd8',
-    tag: 'Gluten free'
+    tag: 'Rich & fudgy'
+  },
+  {
+    name: 'Almond biscotti',
+    category: 'cookies-desserts',
+    categoryLabel: 'Cookies & Desserts',
+    description: 'Crunchy twice-baked biscuits with toasted almonds.',
+    price: 180,
+    emoji: '🍪',
+    background: '#e9e8dc',
+    tag: 'Perfect with coffee'
+  },
+  {
+    name: 'Chocolate macarons',
+    category: 'cookies-desserts',
+    categoryLabel: 'Cookies & Desserts',
+    description: 'Delicate almond shells filled with chocolate ganache.',
+    price: 240,
+    emoji: '🍥',
+    background: '#f0e2d9',
+    tag: 'Small batch'
+  },
+  {
+    name: 'Lemon tart',
+    category: 'cookies-desserts',
+    categoryLabel: 'Cookies & Desserts',
+    description: 'Buttery pastry shell with bright, tangy lemon curd.',
+    price: 170,
+    emoji: '🥧',
+    background: '#e5eadc',
+    tag: 'Bright & zesty'
+  },
+  {
+    name: 'Cappuccino',
+    category: 'drinks',
+    categoryLabel: 'Drinks',
+    description: 'A double espresso topped with silky steamed milk.',
+    price: 180,
+    emoji: '☕',
+    background: '#eee3d2',
+    tag: 'Barista-made'
+  },
+  {
+    name: 'Hot chocolate',
+    category: 'drinks',
+    categoryLabel: 'Drinks',
+    description: 'Rich cocoa blended with warm milk and a little sweetness.',
+    price: 220,
+    emoji: '☕',
+    background: '#e9dfd8',
+    tag: 'Cozy favorite'
+  },
+  {
+    name: 'Cold coffee',
+    category: 'drinks',
+    categoryLabel: 'Drinks',
+    description: 'Chilled coffee, creamy milk, and a touch of vanilla.',
+    price: 200,
+    emoji: '🥤',
+    background: '#e5e9e5',
+    tag: 'Served chilled'
+  },
+  {
+    name: 'Fresh lemon iced tea',
+    category: 'drinks',
+    categoryLabel: 'Drinks',
+    description: 'Black tea poured over ice with fresh lemon.',
+    price: 150,
+    emoji: '🍹',
+    background: '#e5eadc',
+    tag: 'Refreshing'
+  },
+  {
+    name: 'Espresso',
+    category: 'drinks',
+    categoryLabel: 'Drinks',
+    description: 'A bold, smooth shot of freshly pulled espresso.',
+    price: 120,
+    emoji: '☕',
+    background: '#f0e5d8',
+    tag: 'Freshly pulled'
   }
 ];
 
@@ -106,30 +156,50 @@ const categoryButtons = document.querySelectorAll('.category-button');
 const orderStatus = document.querySelector('#order-status');
 const orderTotal = document.querySelector('#order-total');
 const clearOrderButton = document.querySelector('#clear-order');
+const orderButton = document.querySelector('#order-button');
+const orderDetailsToggle = document.querySelector('#order-details-toggle');
+const orderDetails = document.querySelector('#order-details');
+const getBillButton = document.querySelector('#get-bill');
+const dishPreview = document.querySelector('#dish-preview');
+const dishPreviewArt = document.querySelector('#dish-preview-art');
+const dishPreviewEmoji = document.querySelector('#dish-preview-emoji');
+const dishPreviewTitle = document.querySelector('#dish-preview-title');
+const dishPreviewClose = document.querySelector('.dish-preview-close');
 const order = new Map();
+let currentCategory = 'all';
 
 function renderDishes(category = 'all') {
+  currentCategory = category;
   const visibleDishes = category === 'all'
     ? dishes
     : dishes.filter((dish) => dish.category === category);
 
   menuGrid.innerHTML = visibleDishes.map((dish) => {
     const index = dishes.indexOf(dish);
+    const quantity = order.get(index) || 0;
     return `
       <article class="menu-card">
         <div class="dish-art" style="--dish-bg: ${dish.background}">
           <span class="dish-tag">${dish.tag}</span>
-          <span class="dish-emoji" role="img" aria-label="${dish.name}">${dish.emoji}</span>
+          <button class="dish-image-button" type="button" data-preview-index="${index}" aria-label="View ${dish.name} picture">
+            <span class="dish-emoji" aria-hidden="true">${dish.emoji}</span>
+          </button>
         </div>
         <div class="dish-info">
           <div class="dish-title-row">
             <h3 class="dish-title">${dish.name}</h3>
-            <span class="dish-price">$${dish.price}</span>
+            <span class="dish-price">₹${dish.price}</span>
           </div>
           <p class="dish-description">${dish.description}</p>
-          <button class="dish-action" type="button" data-dish-index="${index}" aria-label="Add ${dish.name} to your order">
-            <span aria-hidden="true">+</span> ADD TO ORDER
-          </button>
+          <div class="dish-actions">
+            <button class="dish-action" type="button" data-order-action="add" data-dish-index="${index}" aria-label="Add ${dish.name} to your order">
+              <span aria-hidden="true">+</span> ADD TO ORDER
+            </button>
+            <button class="dish-action remove-action" type="button" data-order-action="remove" data-dish-index="${index}" aria-label="Remove one ${dish.name} from your order" ${quantity === 0 ? 'disabled' : ''}>
+              <span aria-hidden="true">−</span> REMOVE
+            </button>
+            <span class="dish-quantity">${quantity > 0 ? `${quantity} in order` : ''}</span>
+          </div>
         </div>
       </article>`;
   }).join('');
@@ -144,8 +214,23 @@ function updateOrder() {
   orderStatus.textContent = quantity === 0
     ? 'Nothing on the order just yet'
     : `${quantity} ${quantity === 1 ? 'item' : 'items'} on your order`;
-  orderTotal.textContent = `$${total}`;
+  orderTotal.textContent = `₹${total}`;
   clearOrderButton.disabled = quantity === 0;
+  orderButton.disabled = quantity === 0;
+  orderDetailsToggle.disabled = quantity === 0;
+  orderDetails.innerHTML = [...order.entries()].map(([index, count]) => {
+    const dish = dishes[index];
+    return `
+      <div class="order-detail-row">
+        <span>${dish.name} × ${count}</span>
+        <strong>₹${dish.price * count}</strong>
+      </div>`;
+  }).join('');
+
+  if (quantity === 0) {
+    orderDetails.hidden = true;
+    orderDetailsToggle.setAttribute('aria-expanded', 'false');
+  }
 }
 
 categoryButtons.forEach((button) => {
@@ -160,17 +245,67 @@ categoryButtons.forEach((button) => {
 });
 
 menuGrid.addEventListener('click', (event) => {
-  const button = event.target.closest('[data-dish-index]');
+  const previewButton = event.target.closest('[data-preview-index]');
+  if (previewButton) {
+    const dish = dishes[Number(previewButton.dataset.previewIndex)];
+    dishPreviewEmoji.textContent = dish.emoji;
+    dishPreviewTitle.textContent = dish.name;
+    dishPreviewArt.style.setProperty('--dish-bg', dish.background);
+    dishPreview.showModal();
+    return;
+  }
+
+  const button = event.target.closest('[data-order-action]');
   if (!button) return;
 
   const index = Number(button.dataset.dishIndex);
-  order.set(index, (order.get(index) || 0) + 1);
+  const quantity = order.get(index) || 0;
+  if (button.dataset.orderAction === 'add') {
+    order.set(index, quantity + 1);
+  } else if (button.dataset.orderAction === 'remove' && quantity > 0) {
+    if (quantity === 1) {
+      order.delete(index);
+    } else {
+      order.set(index, quantity - 1);
+    }
+  } else {
+    return;
+  }
+
   updateOrder();
+  renderDishes(currentCategory);
+  const updatedButton = menuGrid.querySelector(
+    `[data-order-action="${button.dataset.orderAction}"][data-dish-index="${index}"]`
+  );
+  if (updatedButton) updatedButton.focus();
+});
+
+orderDetailsToggle.addEventListener('click', () => {
+  const expanded = orderDetailsToggle.getAttribute('aria-expanded') !== 'true';
+  orderDetailsToggle.setAttribute('aria-expanded', String(expanded));
+  orderDetails.hidden = !expanded;
+});
+
+orderButton.addEventListener('click', () => {
+  orderDetailsToggle.setAttribute('aria-expanded', 'true');
+  orderDetails.hidden = false;
+  orderDetailsToggle.focus();
+});
+
+dishPreviewClose.addEventListener('click', () => {
+  dishPreview.close();
+});
+
+dishPreview.addEventListener('click', (event) => {
+  if (event.target === dishPreview) {
+    dishPreview.close();
+  }
 });
 
 clearOrderButton.addEventListener('click', () => {
   order.clear();
   updateOrder();
+  renderDishes(currentCategory);
 });
 
 renderDishes();

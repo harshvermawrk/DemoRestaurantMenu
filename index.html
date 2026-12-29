@@ -3,79 +3,86 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#f7f4ed">
-    <meta name="description" content="A little taste of the good stuff at Olive & Ember.">
-    <title>Menu | Olive &amp; Ember</title>
+    <meta name="theme-color" content="#faf4e8">
+    <meta name="description" content="Freshly baked cakes, pastries, cookies and coffee at Saffron & Spice Bakery.">
+    <title>Bakery Menu | RK Bakery &amp; Son</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#" aria-label="Olive and Ember home">
-        <span class="brand-mark" aria-hidden="true">O<span>&amp;</span>E</span>
-        <span class="brand-name">OLIVE <span>&amp;</span> EMBER</span>
+      <a class="brand" href="#" aria-label="RK Bakery & Son home">
+        <span class="brand-mark" aria-hidden="true">R<span>&amp;</span>S</span>
+        <span class="brand-name">RK BAKERY &amp; Son</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#our-story">Our story</a>
         <a class="nav-menu-link" href="#menu">The menu</a>
         <a href="#visit">Find us</a>
       </nav>
-      <a class="header-cta" href="#menu">Come hungry <span aria-hidden="true">↗</span></a>
+      <a class="header-cta" href="#menu">Pick a treat <span aria-hidden="true">↗</span></a>
     </header>
 
     <main>
       <section class="hero" id="our-story">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> GOOD FOOD, GOOD COMPANY</p>
-          <h1>A little more<br> <span>delicious.</span></h1>
-          <p class="hero-description">Seasonal plates, made from scratch, best shared around a table with your favorite people.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> SMALL-BATCH BAKES, MADE WITH LOVE</p>
+          <h1>A little more<br> <span>oven-fresh.</span></h1>
+          <p class="hero-description">Freshly baked pastries, beautiful cakes and the kind of coffee that makes you want to stay awhile.</p>
           <a class="text-link" href="#menu">Take a look at the menu <span aria-hidden="true">↓</span></a>
         </div>
-        <div class="hero-art" aria-label="Illustration of a fresh tomato and herbs" role="img">
+        <div class="hero-art" aria-label="Illustration of a freshly baked pastry and coffee" role="img">
           <span class="sun-shape"></span>
           <span class="hero-leaf leaf-one">✦</span>
           <span class="hero-leaf leaf-two">✦</span>
-          <span class="tomato">🍅</span>
-          <span class="herb">🌿</span>
-          <span class="hero-note">Fresh from<br>our kitchen</span>
-          <span class="art-caption">MADE WITH A LITTLE EXTRA LOVE</span>
+          <span class="tomato">🥐</span>
+          <span class="herb">☕</span>
+          <span class="hero-note">Baked fresh<br>every morning</span>
+          <span class="art-caption">A LITTLE SOMETHING FRESH FROM OUR OVEN</span>
         </div>
         <div class="hero-bottom">
-          <span>NEIGHBORHOOD KITCHEN · EST. 2018</span>
-          <span class="scroll-hint">SCROLL TO FEAST <span aria-hidden="true">↓</span></span>
+          <span>YOUR NEIGHBORHOOD BAKERY · EST. 2018</span>
+          <span class="scroll-hint">SCROLL FOR TREATS <span aria-hidden="true">↓</span></span>
         </div>
       </section>
 
       <section class="menu-section" id="menu">
         <div class="section-heading">
           <div>
-            <p class="eyebrow"><span class="eyebrow-line"></span> THE GOOD STUFF</p>
-            <h2>Made to be <em>shared.</em></h2>
+            <p class="eyebrow"><span class="eyebrow-line"></span> FRESH FROM OUR OVEN</p>
+            <h2>A little treat for <em>everyone.</em></h2>
           </div>
-          <p class="menu-intro">A few of our all-time favorites, prepared fresh every day. Pull up a chair.</p>
+          <p class="menu-intro">Small-batch pastries, sweet bites and freshly made drinks. Find your new favorite.</p>
         </div>
 
         <div class="menu-toolbar">
           <div class="category-list" role="group" aria-label="Filter menu by category">
-            <button class="category-button active" type="button" data-category="all" aria-pressed="true">Everything <span>10</span></button>
-            <button class="category-button" type="button" data-category="small-plates" aria-pressed="false">Small plates <span>3</span></button>
-            <button class="category-button" type="button" data-category="mains" aria-pressed="false">Mains <span>4</span></button>
-            <button class="category-button" type="button" data-category="something-sweet" aria-pressed="false">Something sweet <span>3</span></button>
+            <button class="category-button active" type="button" data-category="all" aria-pressed="true">Everything <span>15</span></button>
+            <button class="category-button" type="button" data-category="cakes-pastries" aria-pressed="false">Cakes &amp; Pastries <span>5</span></button>
+            <button class="category-button" type="button" data-category="cookies-desserts" aria-pressed="false">Cookies &amp; Desserts <span>5</span></button>
+            <button class="category-button" type="button" data-category="drinks" aria-pressed="false">Drinks <span>5</span></button>
           </div>
-          <span class="menu-note"><span class="green-dot"></span> All good things made in-house</span>
         </div>
 
         <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
       </section>
 
+      <dialog class="dish-preview" id="dish-preview" aria-labelledby="dish-preview-title">
+        <button class="dish-preview-close" type="button" aria-label="Close preview">×</button>
+        <div class="dish-preview-art" id="dish-preview-art">
+          <span class="dish-preview-emoji" id="dish-preview-emoji" aria-hidden="true"></span>
+        </div>
+        <h2 id="dish-preview-title"></h2>
+      </dialog>
+
       <section class="visit-section" id="visit">
-        <div class="visit-stamp" aria-hidden="true">GOOD<br>THINGS<br>HAPPEN<br>AROUND<br>THE TABLE</div>
+        <div class="visit-stamp" aria-hidden="true">GOOD<br>THINGS<br>COME<br>FROM<br>THE OVEN</div>
         <div class="visit-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR TABLE'S WAITING</p>
-          <h2>Come as you are.<br><em>Leave a little happier.</em></h2>
-          <p>Drop in for a bite, stay for one more. There's always room at our table.</p>
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR COFFEE AND SOMETHING SWEET ARE WAITING</p>
+          <h2>Come for a treat.<br><em>Stay for another.</em></h2>
+          <p>Stop by for your morning coffee, pick up a box to share, or make any day a little sweeter.</p>
           <div class="visit-details">
-            <div><span class="detail-label">FIND US</span><strong>14 Market Lane, Yourtown</strong></div>
+            <div><span class="detail-label">FIND US</span><strong>14 Spice Market Lane, Yourtown</strong></div>
             <div><span class="detail-label">WHEN WE'RE OPEN</span><strong>Tue–Sun · 11am till late</strong></div>
           </div>
         </div>
@@ -83,16 +90,23 @@
     </main>
 
     <footer class="site-footer">
-      <a class="footer-brand" href="#">OLIVE <span>&amp;</span> EMBER</a>
-      <span>Made with care, served with a smile.</span>
+      <a class="footer-brand" href="#">RK Bakery <span>&amp;</span> Son</a>
+      <span>Made with care, served fresh.</span>
       <a href="#menu">Back to the menu ↑</a>
     </footer>
 
     <aside class="order-bar" aria-live="polite" aria-label="Your order">
-      <span class="order-icon" aria-hidden="true">＋</span>
-      <span class="order-copy"><strong>Your table order</strong><span id="order-status">Nothing on the order just yet</span></span>
-      <span class="order-total" id="order-total">$0</span>
-      <button class="clear-order" id="clear-order" type="button" disabled>Clear</button>
+      <div class="order-copy">
+        <button class="order-summary-toggle" id="order-details-toggle" type="button" aria-expanded="false" aria-controls="order-details" disabled>
+          <span class="order-chevron" aria-hidden="true">⌄</span>
+          <strong>Your order summary</strong>
+          <span id="order-status">Nothing on the order just yet</span>
+        </button>
+        <div class="order-details" id="order-details" hidden></div>
+      </div>
+      <span class="order-total" id="order-total">₹0</span>
+      <button class="order-action-button" id="clear-order" type="button" disabled>Clear</button>
+      <button class="order-action-button" id="order-button" type="button" aria-controls="order-details" disabled>Review order</button>
     </aside>
   </body>
 </html>
